@@ -367,7 +367,7 @@ export function People(): ReactElement {
               <a href="https://scholar.henryhc.net/">Hengcheng Zhu</a>
             </h3>
             <p>
-              PhD 2025; PostDoc at <a href="https://cispa.de/">CISPA</a>
+              PhD 2025; PostDoc at <a href="https://www.imperial.ac.uk">Imperial</a>
             </p>
           </div>
 
